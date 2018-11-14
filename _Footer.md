@@ -1,6 +1,4 @@
-```python
-Redfox __ author
-```
+<h2 align="center">Redfox __ Author</h2>
 <hr> 
 <h2 align="left">Redfox: I loves make friends!</h2>
 <h2 align="left">haitanghuadeng: oh~ I also like making friends!</h2>
